@@ -8,68 +8,106 @@ import {
 // ─── DATA ────────────────────────────────────────────────────────────────────
 
 const PRODUCTS = [
+  // Women's Products
   {
     id: 1, name: 'Silk Draped Midi Dress', brand: 'MAISON ÉLARA',
-    price: 485, oldPrice: 620, category: 'fashion', badge: 'new',
+    price: 485, oldPrice: 620, category: 'womens', badge: 'new',
     rating: 4.8, reviews: 124,
-    img: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80',
+    img: '/src/assets/Silk Draped Midi Dress.png',
   },
   {
     id: 2, name: 'Lumière Serum Collection', brand: 'CIEL BEAUTÉ',
-    price: 210, oldPrice: null, category: 'beauty', badge: 'hot',
+    price: 210, oldPrice: null, category: 'womens', badge: 'hot',
     rating: 4.9, reviews: 87,
-    img: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80',
+    img: '/src/assets/Lumière Serum Collection.png',
   },
+  {
+    id: 5, name: 'Merino Wrap Coat', brand: 'MAISON ÉLARA',
+    price: 395, oldPrice: 590, category: 'womens', badge: 'sale',
+    rating: 4.9, reviews: 178,
+    img: '/src/assets/Merino Wrap Coat.png',
+  },
+  {
+    id: 8, name: 'Croc-Embossed Mini Bag', brand: 'ORLA FINE',
+    price: 245, oldPrice: null, category: 'womens', badge: 'new',
+    rating: 4.7, reviews: 139,
+    img: '/src/assets/Croc-Embossed Mini Bag.png',
+  },
+  // Men's Products
+  {
+    id: 9, name: 'Classic Oxford Shirt', brand: 'MANYAVAR',
+    price: 320, oldPrice: 450, category: 'mens', badge: 'new',
+    rating: 4.7, reviews: 89,
+    img: '/src/assets/Classic Oxford Shirt.png',
+  },
+  {
+    id: 10, name: 'Premium Leather Wallet', brand: 'HIDESIGN',
+    price: 185, oldPrice: null, category: 'mens', badge: 'hot',
+    rating: 4.8, reviews: 156,
+    img: '/src/assets/Premium Leather Wallet.png',
+  },
+  {
+    id: 11, name: 'Men\'s Grooming Kit', brand: 'THE MAN COMPANY',
+    price: 145, oldPrice: 200, category: 'mens', badge: 'sale',
+    rating: 4.6, reviews: 203,
+    img: '/src/assets/Men\'s Grooming Kit.png',
+  },
+  {
+    id: 12, name: 'Designer Kurta Set', brand: 'BIBA',
+    price: 275, oldPrice: null, category: 'mens', badge: 'new',
+    rating: 4.9, reviews: 67,
+    img: '/src/assets/Designer Kurta Set.png',
+  },
+  // Jewelry Products
+  {
+    id: 4, name: 'Gold Leaf Statement Ring', brand: 'ORLA FINE',
+    price: 165, oldPrice: null, category: 'jewelry', badge: 'new',
+    rating: 4.6, reviews: 203,
+    img: '/src/assets/Gold Leaf Statement Ring.png',
+  },
+  {
+    id: 13, name: 'Diamond Pendant Necklace', brand: 'TANISHQ',
+    price: 890, oldPrice: 1200, category: 'jewelry', badge: 'sale',
+    rating: 4.8, reviews: 145,
+    img: '/src/assets/Diamond Pendant Necklace.png',
+  },
+  {
+    id: 14, name: 'Pearl Drop Earrings', brand: 'KALYAN JEWELLERS',
+    price: 320, oldPrice: null, category: 'jewelry', badge: 'new',
+    rating: 4.7, reviews: 89,
+    img: '/src/assets/Pearl Drop Earrings.png',
+  },
+  // Home & Living (keeping as separate)
   {
     id: 3, name: 'Woven Rattan Side Table', brand: 'ATELIER FORM',
     price: 340, oldPrice: 490, category: 'home', badge: 'sale',
     rating: 4.7, reviews: 56,
-    img: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80',
-  },
-  {
-    id: 4, name: 'Gold Leaf Statement Ring', brand: 'ORLA FINE',
-    price: 165, oldPrice: null, category: 'accessories', badge: 'new',
-    rating: 4.6, reviews: 203,
-    img: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&q=80',
-  },
-  {
-    id: 5, name: 'Merino Wrap Coat', brand: 'MAISON ÉLARA',
-    price: 395, oldPrice: 590, category: 'fashion', badge: 'sale',
-    rating: 4.9, reviews: 178,
-    img: 'https://images.unsplash.com/photo-1539533018447-63fcce2678e4?w=600&q=80',
+    img: '/src/assets/Woven Rattan Side Table.png',
   },
   {
     id: 6, name: 'Velvet Cushion Set', brand: 'ATELIER FORM',
     price: 120, oldPrice: null, category: 'home', badge: null,
     rating: 4.5, reviews: 44,
-    img: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80',
-  },
-  {
-    id: 7, name: 'Noir Parfum Intense', brand: 'CIEL BEAUTÉ',
-    price: 285, oldPrice: 320, category: 'beauty', badge: 'hot',
-    rating: 4.8, reviews: 92,
-    img: 'https://images.unsplash.com/photo-1541643600914-78b084683702?w=600&q=80',
-  },
-  {
-    id: 8, name: 'Croc-Embossed Mini Bag', brand: 'ORLA FINE',
-    price: 245, oldPrice: null, category: 'accessories', badge: 'new',
-    rating: 4.7, reviews: 139,
-    img: 'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80',
+    img: '/src/assets/Velvet Cushion Set.png',
   },
 ];
 
 const CATEGORIES = [
   {
-    id: 1, name: 'Fashion', count: 214, size: 'large',
-    img: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80',
+    id: 1, name: 'Women\'s', count: 124, size: 'large',
+    img: '/src/assets/Women\'s.png',
   },
   {
-    id: 2, name: 'Beauty', count: 98,  size: 'small',
-    img: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=80',
+    id: 2, name: 'Men\'s', count: 98, size: 'small',
+    img: '/src/assets/Men\'s.png',
   },
   {
-    id: 3, name: 'Home & Living', count: 76, size: 'small',
-    img: 'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=600&q=80',
+    id: 3, name: 'Jewelry', count: 76, size: 'small',
+    img: '/src/assets/jwelry.png',
+  },
+  {
+    id: 4, name: 'Home & Living', count: 45, size: 'small',
+    img: '/src/assets/Home & Living.png',
   },
 ];
 
@@ -178,7 +216,7 @@ function Navbar({ cartCount, onCartOpen }) {
 
         {/* Desktop Nav */}
         <ul className="hidden lg:flex items-center gap-10">
-          {['Collections', 'Categories', 'Editorial', 'About'].map(link => (
+          {['Women\'s', 'Men\'s', 'Jewelry', 'Home', 'About'].map(link => (
             <li key={link}>
               <a
                 href={`#${link.toLowerCase()}`}
@@ -225,7 +263,7 @@ function Navbar({ cartCount, onCartOpen }) {
       {/* Mobile menu */}
       {menuOpen && (
         <div className="lg:hidden px-6 pb-6 pt-2" style={{ background: 'rgba(245,240,232,0.97)', borderTop: '1px solid rgba(200,169,110,0.2)' }}>
-          {['Collections', 'Categories', 'Editorial', 'About'].map(link => (
+          {['Women\'s', 'Men\'s', 'Jewelry', 'Home', 'About'].map(link => (
             <a key={link} href={`#${link.toLowerCase()}`} onClick={() => setMenuOpen(false)}
               className="block py-3 text-[12px] tracking-widest uppercase border-b"
               style={{ fontFamily: '"DM Mono", monospace', borderColor: 'rgba(200,169,110,0.2)' }}
@@ -299,7 +337,7 @@ function Hero({ onShop }) {
       <div className="relative hidden lg:flex overflow-hidden" style={{ background: '#1A1917', height: 'calc(100vh - 6rem)', marginTop: '6rem' }}>
         <div className="hero-img-wrap absolute inset-0 overflow-hidden">
           <img
-            src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=900&q=80"
+            src="/src/assets/hero.png"
             alt="Luxury fashion editorial"
             className="w-full h-full object-cover"
             style={{ opacity: 0.85 }}
@@ -318,13 +356,13 @@ function Hero({ onShop }) {
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
             >
-              <circle cx="60" cy="60" r="56" stroke="#C8A96E" strokeWidth="0.8" strokeDasharray="4 6" />
+              <circle cx="60" cy="60" r="56" stroke="#000000" strokeWidth="0.8" strokeDasharray="4 6" />
               {Array.from({ length: 14 }).map((_, i) => {
                 const angle = (i * 360) / 14;
                 const rad = (angle * Math.PI) / 180;
                 const x = 60 + 48 * Math.cos(rad);
                 const y = 60 + 48 * Math.sin(rad);
-                return <circle key={i} cx={x} cy={y} r="1.5" fill="#C8A96E" />;
+                return <circle key={i} cx={x} cy={y} r="1.5" fill="#000000" />;
               })}
             </svg>
             {/* Text path */}
@@ -336,15 +374,15 @@ function Hero({ onShop }) {
               <defs>
                 <path id="circlePath" d="M60,60 m-40,0 a40,40 0 1,1 80,0 a40,40 0 1,1 -80,0" />
               </defs>
-              <text fill="#C8A96E" style={{ fontSize: '7.5px', fontFamily: '"DM Mono", monospace', letterSpacing: '0.28em' }}>
+              <text fill="#000000" style={{ fontSize: '7.5px', fontFamily: '"DM Mono", monospace', letterSpacing: '0.28em' }}>
                 <textPath href="#circlePath">NEW SEASON 2026 • LUXE COLLECTIVE •</textPath>
               </text>
             </svg>
             {/* Inner content — counter-rotates */}
             <div className="absolute inset-0 flex items-center justify-center animate-counter-spin">
               <div className="text-center">
-                <div className="text-[10px] tracking-widest uppercase" style={{ fontFamily: '"DM Mono", monospace', color: '#C8A96E' }}>Shop</div>
-                <div className="text-[10px] tracking-widest uppercase" style={{ fontFamily: '"DM Mono", monospace', color: '#C8A96E' }}>Now</div>
+                <div className="text-[10px] tracking-widest uppercase" style={{ fontFamily: '"DM Mono", monospace', color: '#000000' }}>Shop</div>
+                <div className="text-[10px] tracking-widest uppercase" style={{ fontFamily: '"DM Mono", monospace', color: '#000000' }}>Now</div>
               </div>
             </div>
           </div>
@@ -352,8 +390,8 @@ function Hero({ onShop }) {
 
         {/* Image annotation */}
         <div className="absolute top-16 left-8 flex items-center gap-3">
-          <div className="w-8 h-px" style={{ background: '#C8A96E' }} />
-          <span className="text-[10px] tracking-widest uppercase" style={{ fontFamily: '"DM Mono", monospace', color: '#C8A96E' }}>Editorial SS/26</span>
+          <div className="w-8 h-px" style={{ background: '#000000' }} />
+          <span className="text-[10px] tracking-widest uppercase" style={{ fontFamily: '"DM Mono", monospace', color: '#000000' }}>Editorial SS/26</span>
         </div>
       </div>
     </section>
