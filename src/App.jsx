@@ -13,101 +13,101 @@ const PRODUCTS = [
     id: 1, name: 'Silk Draped Midi Dress', brand: 'MAISON ÉLARA',
     price: 485, oldPrice: 620, category: 'womens', badge: 'new',
     rating: 4.8, reviews: 124,
-    img: '/src/assets/Silk Draped Midi Dress.png',
+    img: '/assets/Silk Draped Midi Dress.png',
   },
   {
     id: 2, name: 'Lumière Serum Collection', brand: 'CIEL BEAUTÉ',
     price: 210, oldPrice: null, category: 'womens', badge: 'hot',
     rating: 4.9, reviews: 87,
-    img: '/src/assets/Lumière Serum Collection.png',
+    img: '/assets/Lumière Serum Collection.png',
   },
   {
     id: 5, name: 'Merino Wrap Coat', brand: 'MAISON ÉLARA',
     price: 395, oldPrice: 590, category: 'womens', badge: 'sale',
     rating: 4.9, reviews: 178,
-    img: '/src/assets/Merino Wrap Coat.png',
+    img: '/assets/Merino Wrap Coat.png',
   },
   {
     id: 8, name: 'Croc-Embossed Mini Bag', brand: 'ORLA FINE',
     price: 245, oldPrice: null, category: 'womens', badge: 'new',
     rating: 4.7, reviews: 139,
-    img: '/src/assets/Croc-Embossed Mini Bag.png',
+    img: '/assets/Croc-Embossed Mini Bag.png',
   },
   // Men's Products
   {
     id: 9, name: 'Classic Oxford Shirt', brand: 'MANYAVAR',
     price: 320, oldPrice: 450, category: 'mens', badge: 'new',
     rating: 4.7, reviews: 89,
-    img: '/src/assets/Classic Oxford Shirt.png',
+    img: '/assets/Classic Oxford Shirt.png',
   },
   {
     id: 10, name: 'Premium Leather Wallet', brand: 'HIDESIGN',
     price: 185, oldPrice: null, category: 'mens', badge: 'hot',
     rating: 4.8, reviews: 156,
-    img: '/src/assets/Premium Leather Wallet.png',
+    img: '/assets/Premium Leather Wallet.png',
   },
   {
     id: 11, name: 'Men\'s Grooming Kit', brand: 'THE MAN COMPANY',
     price: 145, oldPrice: 200, category: 'mens', badge: 'sale',
     rating: 4.6, reviews: 203,
-    img: '/src/assets/Men\'s Grooming Kit.png',
+    img: '/assets/Men\'s Grooming Kit.png',
   },
   {
     id: 12, name: 'Designer Kurta Set', brand: 'BIBA',
     price: 275, oldPrice: null, category: 'mens', badge: 'new',
     rating: 4.9, reviews: 67,
-    img: '/src/assets/Designer Kurta Set.png',
+    img: '/assets/Designer Kurta Set.png',
   },
   // Jewelry Products
   {
     id: 4, name: 'Gold Leaf Statement Ring', brand: 'ORLA FINE',
     price: 165, oldPrice: null, category: 'jewelry', badge: 'new',
     rating: 4.6, reviews: 203,
-    img: '/src/assets/Gold Leaf Statement Ring.png',
+    img: '/assets/Gold Leaf Statement Ring.png',
   },
   {
     id: 13, name: 'Diamond Pendant Necklace', brand: 'TANISHQ',
     price: 890, oldPrice: 1200, category: 'jewelry', badge: 'sale',
     rating: 4.8, reviews: 145,
-    img: '/src/assets/Diamond Pendant Necklace.png',
+    img: '/assets/Diamond Pendant Necklace.png',
   },
   {
     id: 14, name: 'Pearl Drop Earrings', brand: 'KALYAN JEWELLERS',
     price: 320, oldPrice: null, category: 'jewelry', badge: 'new',
     rating: 4.7, reviews: 89,
-    img: '/src/assets/Pearl Drop Earrings.png',
+    img: '/assets/Pearl Drop Earrings.png',
   },
   // Home & Living (keeping as separate)
   {
     id: 3, name: 'Woven Rattan Side Table', brand: 'ATELIER FORM',
     price: 340, oldPrice: 490, category: 'home', badge: 'sale',
     rating: 4.7, reviews: 56,
-    img: '/src/assets/Woven Rattan Side Table.png',
+    img: '/assets/Woven Rattan Side Table.png',
   },
   {
     id: 6, name: 'Velvet Cushion Set', brand: 'ATELIER FORM',
     price: 120, oldPrice: null, category: 'home', badge: null,
     rating: 4.5, reviews: 44,
-    img: '/src/assets/Velvet Cushion Set.png',
+    img: '/assets/Velvet Cushion Set.png',
   },
 ];
 
 const CATEGORIES = [
   {
     id: 1, name: 'Women\'s', count: 124, size: 'large',
-    img: '/src/assets/Women\'s.png',
+    img: '/assets/Women\'s.png',
   },
   {
     id: 2, name: 'Men\'s', count: 98, size: 'small',
-    img: '/src/assets/Men\'s.png',
+    img: '/assets/Men\'s.png',
   },
   {
     id: 3, name: 'Jewelry', count: 76, size: 'small',
-    img: '/src/assets/jwelry.png',
+    img: '/assets/Jewelry.png',
   },
   {
     id: 4, name: 'Home & Living', count: 45, size: 'small',
-    img: '/src/assets/Home & Living.png',
+    img: '/assets/Home & Living.png',
   },
 ];
 
@@ -337,7 +337,7 @@ function Hero({ onShop }) {
       <div className="relative hidden lg:flex overflow-hidden" style={{ background: '#1A1917', height: 'calc(100vh - 6rem)', marginTop: '6rem' }}>
         <div className="hero-img-wrap absolute inset-0 overflow-hidden">
           <img
-            src="/src/assets/hero.png"
+            src="/assets/hero.png"
             alt="Luxury fashion editorial"
             className="w-full h-full object-cover"
             style={{ opacity: 0.85 }}
